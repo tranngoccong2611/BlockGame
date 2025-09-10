@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf6236f8d39c9404289351b0d8206562, type: 3}
+  m_Name: Bronze
+  m_EditorClassIdentifier: 
+  NormalSprite: {fileID: 21300000, guid: 71af351ab81a1b149b6cb93b6fe41cdd, type: 3}
+  HighlightSprite: {fileID: 21300000, guid: 73fbbdf02053592429e905cc3a97f512, type: 3}
+  BoardBG: {fileID: 21300000, guid: 8b1cc2ed802968b479da567390547418, type: 3}
+  GameBG: {fileID: 21300000, guid: 8b1cc2ed802968b479da567390547418, type: 3}
+  ScoreIcon: {fileID: 21300000, guid: 27e2b34e96e89724f8240e5fb7f2a739, type: 3}
+  SettingIcon: {fileID: 21300000, guid: 3039ed1433d5b3345b896eae3d34180a, type: 3}
+  SettingPanel: {fileID: 21300000, guid: 8b1cc2ed802968b479da567390547418, type: 3}
+  HomeIcon: {fileID: 21300000, guid: 8b1cc2ed802968b479da567390547418, type: 3}
+  RestartIcon: {fileID: 21300000, guid: 8b1cc2ed802968b479da567390547418, type: 3}
+  MusicIcon: {fileID: 21300000, guid: 61eec165d3a29454e90f7a083bb2adfd, type: 3}
+  LoseIcon: {fileID: 21300000, guid: 0eb993dda8c633541a8f07261e16f9d3, type: 3}
+  ToggleOn: {fileID: 21300000, guid: 401b03ddc745fe04bb436c9e9164d291, type: 3}
+  ToggleOff: {fileID: 21300000, guid: 779ea8422baa1ad4cb2d7496abdb52a0, type: 3}
